@@ -1,4 +1,4 @@
-## Hi, I’m Yifan Niu (牛奕帆) 👋
+## Hi, I’m Yifan Niu 👋
 
 I’m an undergraduate studen at Beihang University, with a research interest in multimodal AI.  
 
